@@ -1,0 +1,435 @@
+{
+  "members": [
+    {
+      "id": 1,
+      "name": "Fehérváry Attila",
+      "email": "feheruaru@gmail.com",
+      "phone": "+36204159893",
+      "nfc_uid": "04:18:7e:53:cb:2a:81",
+      "remaining_occasions": 2,
+      "gdpr_accepted": true,
+      "history": [{ "type": "buy", "date": "2026-06-04T12:00:00.000Z", "amount": 2 }]
+    },
+    {
+      "id": 2,
+      "name": "Hahn Làszlo",
+      "email": "hahnestsa@vipmail.hu",
+      "phone": "06209775639",
+      "nfc_uid": "04:18:b5:53:cb:2a:81",
+      "remaining_occasions": 2,
+      "gdpr_accepted": true,
+      "history": [{ "type": "buy", "date": "2026-06-04T12:00:00.000Z", "amount": 2 }]
+    },
+    {
+      "id": 3,
+      "name": "Dr Gabos Szilvia",
+      "email": "gabosszilvia@gabosugyved.hu",
+      "phone": "36204325007",
+      "nfc_uid": "04:1c:1d:54:cb:2a:81",
+      "remaining_occasions": 4,
+      "gdpr_accepted": true,
+      "history": [{ "type": "buy", "date": "2026-06-04T12:00:00.000Z", "amount": 4 }]
+    },
+    {
+      "id": 4,
+      "name": "Reményi Zsolt",
+      "email": "remenyi.zsolt@gmail.com",
+      "phone": "+36306999712",
+      "nfc_uid": "04:1c:7a:52:cb:2a:81",
+      "remaining_occasions": 3,
+      "gdpr_accepted": true,
+      "history": [{ "type": "buy", "date": "2026-06-04T12:00:00.000Z", "amount": 3 }]
+    },
+    {
+      "id": 5,
+      "name": "Balllai Oszkár",
+      "email": "donsingx@gmail.com",
+      "phone": "+36307770676",
+      "nfc_uid": "04:1e:5d:53:cb:2a:81",
+      "remaining_occasions": 2,
+      "gdpr_accepted": true,
+      "history": [{ "type": "buy", "date": "2026-06-04T12:00:00.000Z", "amount": 2 }]
+    },
+    {
+      "id": 6,
+      "name": "Schütz Rita",
+      "email": "schutzrita@t-online.hu",
+      "phone": "+36209107077",
+      "nfc_uid": "04:32:9f:52:cb:2a:81",
+      "remaining_occasions": 1,
+      "gdpr_accepted": true,
+      "history": [{ "type": "buy", "date": "2026-06-04T12:00:00.000Z", "amount": 1 }]
+    },
+    {
+      "id": 7,
+      "name": "Boyko",
+      "email": "boyko@freemail.hu",
+      "phone": "+36303216009",
+      "nfc_uid": "04:36:3a:52:cb:2a:81",
+      "remaining_occasions": 0,
+      "gdpr_accepted": true,
+      "history": [{ "type": "buy", "date": "2026-06-04T12:00:00.000Z", "amount": 0 }]
+    },
+    {
+      "id": 8,
+      "name": "Erőss Tibor",
+      "email": "erosstibor@gmail.com",
+      "phone": "+36707709007",
+      "nfc_uid": "04:37:91:54:cb:2a:81",
+      "remaining_occasions": 3,
+      "gdpr_accepted": true,
+      "history": [{ "type": "buy", "date": "2026-06-04T12:00:00.000Z", "amount": 3 }]
+    },
+    {
+      "id": 9,
+      "name": "Balla Klára",
+      "email": "ballaklara11@gmail.com",
+      "phone": "+36303718399",
+      "nfc_uid": "04:3f:1d:52:cb:2a:81",
+      "remaining_occasions": 3,
+      "gdpr_accepted": true,
+      "history": [{ "type": "buy", "date": "2026-06-04T12:00:00.000Z", "amount": 3 }]
+    },
+    {
+      "id": 10,
+      "name": "Smajda Edina",
+      "email": "hazelledina@gmail.com",
+      "phone": "06304461461",
+      "nfc_uid": "04:41:17:54:cb:2a:81",
+      "remaining_occasions": 3,
+      "gdpr_accepted": true,
+      "history": [{ "type": "buy", "date": "2026-06-04T12:00:00.000Z", "amount": 3 }]
+    },
+    {
+      "id": 11,
+      "name": "Zsiga Anett",
+      "email": "zsiganett@gmail.com",
+      "phone": "+36208522663",
+      "nfc_uid": "04:41:bc:53:cb:2a:81",
+      "remaining_occasions": 3,
+      "gdpr_accepted": true,
+      "history": [{ "type": "buy", "date": "2026-06-04T12:00:00.000Z", "amount": 3 }]
+    },
+    {
+      "id": 12,
+      "name": "Balogh Georgina",
+      "email": "baloghgina@hotmail.com",
+      "phone": "+36304758833",
+      "nfc_uid": "04:42:e1:53:cb:2a:81",
+      "remaining_occasions": 2,
+      "gdpr_accepted": true,
+      "history": [{ "type": "buy", "date": "2026-06-04T12:00:00.000Z", "amount": 2 }]
+    },
+    {
+      "id": 13,
+      "name": "Birò Attila",
+      "email": "attila077@gmail.com",
+      "phone": "06203362975",
+      "nfc_uid": "04:44:88:52:cb:2a:81",
+      "remaining_occasions": 3,
+      "gdpr_accepted": true,
+      "history": [{ "type": "buy", "date": "2026-06-04T12:00:00.000Z", "amount": 3 }]
+    },
+    {
+      "id": 14,
+      "name": "FarkasJanó",
+      "email": "farkasjano@gmail.com",
+      "phone": "+36302360033",
+      "nfc_uid": "04:46:04:79:3e:61:80",
+      "remaining_occasions": 3,
+      "gdpr_accepted": true,
+      "history": [{ "type": "buy", "date": "2026-06-04T12:00:00.000Z", "amount": 3 }]
+    },
+    {
+      "id": 15,
+      "name": "Holló Henriett",
+      "email": "holloheni95@gmail.com",
+      "phone": "06206671467",
+      "nfc_uid": "04:53:f8:52:cb:2a:81",
+      "remaining_occasions": 3,
+      "gdpr_accepted": true,
+      "history": [{ "type": "buy", "date": "2026-06-04T12:00:00.000Z", "amount": 3 }]
+    },
+    {
+      "id": 16,
+      "name": "Dési Viktor",
+      "email": "desiviktorw@gmail.com",
+      "phone": "+36303047405",
+      "nfc_uid": "04:67:41:52:cb:2a:81",
+      "remaining_occasions": 3,
+      "gdpr_accepted": true,
+      "history": [{ "type": "buy", "date": "2026-06-04T12:00:00.000Z", "amount": 3 }]
+    },
+    {
+      "id": 17,
+      "name": "Kőszeg György",
+      "email": "koszeggy@gmail.com",
+      "phone": "+36309082164",
+      "nfc_uid": "04:77:5f:53:cb:2a:81",
+      "remaining_occasions": 1,
+      "gdpr_accepted": true,
+      "history": [{ "type": "buy", "date": "2026-06-04T12:00:00.000Z", "amount": 1 }]
+    },
+    {
+      "id": 18,
+      "name": "Mlinàrik Tamás",
+      "email": "mlinarikt@gmail.com",
+      "phone": "703331481",
+      "nfc_uid": "04:7c:39:52:cb:2a:81",
+      "remaining_occasions": 2,
+      "gdpr_accepted": true,
+      "history": [{ "type": "buy", "date": "2026-06-04T12:00:00.000Z", "amount": 2 }]
+    },
+    {
+      "id": 19,
+      "name": "Szintai Làszló",
+      "email": "laszlo.szintai@gmail.com",
+      "phone": "06202576965",
+      "nfc_uid": "04:7d:64:54:cb:2a:81",
+      "remaining_occasions": 1,
+      "gdpr_accepted": true,
+      "history": [{ "type": "buy", "date": "2026-06-04T12:00:00.000Z", "amount": 1 }]
+    },
+    {
+      "id": 20,
+      "name": "Gömze László",
+      "email": "gomze.laszlo@gmail.com",
+      "phone": "",
+      "nfc_uid": "04:7f:6b:52:cb:2a:81",
+      "remaining_occasions": 2,
+      "gdpr_accepted": true,
+      "history": [{ "type": "buy", "date": "2026-06-04T12:00:00.000Z", "amount": 2 }]
+    },
+    {
+      "id": 21,
+      "name": "Kovács Nóra",
+      "email": "nora.kovacs.92@gmail.com",
+      "phone": "+36702618808",
+      "nfc_uid": "04:88:bf:52:cb:2a:81",
+      "remaining_occasions": 2,
+      "gdpr_accepted": true,
+      "history": [{ "type": "buy", "date": "2026-06-04T12:00:00.000Z", "amount": 2 }]
+    },
+    {
+      "id": 22,
+      "name": "Farkas Andrea",
+      "email": "afarkas1971@gmail.com",
+      "phone": "06303404719",
+      "nfc_uid": "04:8d:44:53:cb:2a:81",
+      "remaining_occasions": 3,
+      "gdpr_accepted": true,
+      "history": [{ "type": "buy", "date": "2026-06-04T12:00:00.000Z", "amount": 3 }]
+    },
+    {
+      "id": 23,
+      "name": "Kolozsvári Attila",
+      "email": "pozdorja@gmail.com",
+      "phone": "+36302949055",
+      "nfc_uid": "04:92:73:54:cb:2a:81",
+      "remaining_occasions": 1,
+      "gdpr_accepted": true,
+      "history": [{ "type": "buy", "date": "2026-06-04T12:00:00.000Z", "amount": 1 }]
+    },
+    {
+      "id": 24,
+      "name": "Horváth Éva",
+      "email": "horvathevus@gmail.com",
+      "phone": "36302914030",
+      "nfc_uid": "04:94:6a:54:cb:2a:81",
+      "remaining_occasions": 2,
+      "gdpr_accepted": true,
+      "history": [{ "type": "buy", "date": "2026-06-04T12:00:00.000Z", "amount": 2 }]
+    },
+    {
+      "id": 25,
+      "name": "Magyar Csilla",
+      "email": "magyarcsilla19@gmail.com",
+      "phone": "06208008628",
+      "nfc_uid": "04:96:3b:54:cb:2a:81",
+      "remaining_occasions": 3,
+      "gdpr_accepted": true,
+      "history": [{ "type": "buy", "date": "2026-06-04T12:00:00.000Z", "amount": 3 }]
+    },
+    {
+      "id": 26,
+      "name": "Virág Laura",
+      "email": "drlauravirag@gmail.com",
+      "phone": "06202259696",
+      "nfc_uid": "04:97:3c:54:cb:2a:81",
+      "remaining_occasions": 2,
+      "gdpr_accepted": true,
+      "history": [{ "type": "buy", "date": "2026-06-04T12:00:00.000Z", "amount": 2 }]
+    },
+    {
+      "id": 27,
+      "name": "Benczúr András",
+      "email": "benczur@sztaki.hu",
+      "phone": "+362026372720",
+      "nfc_uid": "04:97:af:53:cb:2a:81",
+      "remaining_occasions": 1,
+      "gdpr_accepted": true,
+      "history": [{ "type": "buy", "date": "2026-06-04T12:00:00.000Z", "amount": 1 }]
+    },
+    {
+      "id": 28,
+      "name": "Gombás Csaba",
+      "email": "csaba.gombas@daino.hu",
+      "phone": "+36702032773",
+      "nfc_uid": "04:9a:5d:52:cb:2a:81",
+      "remaining_occasions": 2,
+      "gdpr_accepted": true,
+      "history": [{ "type": "buy", "date": "2026-06-04T12:00:00.000Z", "amount": 2 }]
+    },
+    {
+      "id": 29,
+      "name": "Elena Kucherenko",
+      "email": "vietlenasan@yandex.ru",
+      "phone": "+36300919220",
+      "nfc_uid": "04:9d:96:53:cb:2a:81",
+      "remaining_occasions": 4,
+      "gdpr_accepted": true,
+      "history": [{ "type": "buy", "date": "2026-06-04T12:00:00.000Z", "amount": 4 }]
+    },
+    {
+      "id": 30,
+      "name": "Pénzes Gabriella",
+      "email": "gabriella.penzes84@gmail.com",
+      "phone": "+36304819677",
+      "nfc_uid": "04:b2:a8:53:cb:2a:81",
+      "remaining_occasions": 1,
+      "gdpr_accepted": true,
+      "history": [{ "type": "buy", "date": "2026-06-04T12:00:00.000Z", "amount": 1 }]
+    },
+    {
+      "id": 31,
+      "name": "Nêmeth Àgota",
+      "email": "bcinvest t-omline.hu",
+      "phone": "+36302260500",
+      "nfc_uid": "04:b5:b2:53:cb:2a:81",
+      "remaining_occasions": 2,
+      "gdpr_accepted": true,
+      "history": [{ "type": "buy", "date": "2026-06-04T12:00:00.000Z", "amount": 2 }]
+    },
+    {
+      "id": 32,
+      "name": "Döbrönte Zoltán",
+      "email": "zoltan.dobronte@gmail.com",
+      "phone": "+36302972764",
+      "nfc_uid": "04:b8:cd:53:cb:2a:81",
+      "remaining_occasions": 3,
+      "gdpr_accepted": true,
+      "history": [{ "type": "buy", "date": "2026-06-04T12:00:00.000Z", "amount": 3 }]
+    },
+    {
+      "id": 33,
+      "name": "Bella Zsolt",
+      "email": "zsolt.bella66@gmail.com",
+      "phone": "",
+      "nfc_uid": "04:ce:c8:53:cb:2a:81",
+      "remaining_occasions": 2,
+      "gdpr_accepted": true,
+      "history": [{ "type": "buy", "date": "2026-06-04T12:00:00.000Z", "amount": 2 }]
+    },
+    {
+      "id": 34,
+      "name": "Szekeres Ildikó",
+      "email": "hszekeres.ildiko@gmail.com",
+      "phone": "+36204833524",
+      "nfc_uid": "04:ce:e3:53:cb:2a:81",
+      "remaining_occasions": 3,
+      "gdpr_accepted": true,
+      "history": [{ "type": "buy", "date": "2026-06-04T12:00:00.000Z", "amount": 3 }]
+    },
+    {
+      "id": 35,
+      "name": "Nagy Sándor",
+      "email": "wizardsanyi@gmail.hu",
+      "phone": "06203780719",
+      "nfc_uid": "04:cf:34:54:cb:2a:81",
+      "remaining_occasions": 2,
+      "gdpr_accepted": true,
+      "history": [{ "type": "buy", "date": "2026-06-04T12:00:00.000Z", "amount": 2 }]
+    },
+    {
+      "id": 36,
+      "name": "Kécskei Csaba",
+      "email": "cskecskei@gmail.com",
+      "phone": "06303296202",
+      "nfc_uid": "04:db:1b:54:cb:2a:81",
+      "remaining_occasions": 1,
+      "gdpr_accepted": true,
+      "history": [{ "type": "buy", "date": "2026-06-04T12:00:00.000Z", "amount": 1 }]
+    },
+    {
+      "id": 37,
+      "name": "Girus László",
+      "email": "laszlo.girus@gmail.com",
+      "phone": "305872472",
+      "nfc_uid": "04:dd:69:52:cb:2a:81",
+      "remaining_occasions": 3,
+      "gdpr_accepted": true,
+      "history": [{ "type": "buy", "date": "2026-06-04T12:00:00.000Z", "amount": 3 }]
+    },
+    {
+      "id": 38,
+      "name": "Belányi Szilvia",
+      "email": "beszszi@gmail.com",
+      "phone": "06704517821",
+      "nfc_uid": "04:df:64:52:cb:2a:81",
+      "remaining_occasions": 3,
+      "gdpr_accepted": true,
+      "history": [{ "type": "buy", "date": "2026-06-04T12:00:00.000Z", "amount": 3 }]
+    },
+    {
+      "id": 39,
+      "name": "Hargitai Attila",
+      "email": "hargittai.attila@gmail.com",
+      "phone": "06209468703",
+      "nfc_uid": "04:ee:f5:78:3e:61:81",
+      "remaining_occasions": 3,
+      "gdpr_accepted": true,
+      "history": [{ "type": "buy", "date": "2026-06-04T12:00:00.000Z", "amount": 3 }]
+    },
+    {
+      "id": 40,
+      "name": "Horváth Krisztina",
+      "email": "hkrisztina681129@gmail.com",
+      "phone": "06202166489",
+      "nfc_uid": "04:f3:54:54:cb:2a:81",
+      "remaining_occasions": 2,
+      "gdpr_accepted": true,
+      "history": [{ "type": "buy", "date": "2026-06-04T12:00:00.000Z", "amount": 2 }]
+    },
+    {
+      "id": 41,
+      "name": "Mátyás Tünde",
+      "email": "tundem721@gmail.com",
+      "phone": "06202874666",
+      "nfc_uid": "04:f8:e2:52:cb:2a:81",
+      "remaining_occasions": 2,
+      "gdpr_accepted": true,
+      "history": [{ "type": "buy", "date": "2026-06-04T12:00:00.000Z", "amount": 2 }]
+    },
+    {
+      "id": 42,
+      "name": "Kurucz Anita",
+      "email": "ankurucz@hotmail.com",
+      "phone": "+36307460453",
+      "nfc_uid": "04:fc:11:53:cb:2a:81",
+      "remaining_occasions": 1,
+      "gdpr_accepted": true,
+      "history": [{ "type": "buy", "date": "2026-06-04T12:00:00.000Z", "amount": 1 }]
+    },
+    {
+      "id": 43,
+      "name": "Vígh Sándor",
+      "email": "svigh@t-online.hu",
+      "phone": "+36309303795",
+      "nfc_uid": "04:fd:bf:52:cb:2a:81",
+      "remaining_occasions": 3,
+      "gdpr_accepted": true,
+      "history": [{ "type": "buy", "date": "2026-06-04T12:00:00.000Z", "amount": 3 }]
+    }
+  ],
+  "logs": []
+}

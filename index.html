@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="hu">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salsa Beléptető Rendszer</title>
+    <!-- Beolvassuk a külön álló dizájn fájlt -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Fix felső navigációs sáv -->
+    <nav id="nav-bar">
+        <button class="nav-btn active" data-page="0"><span>👤</span>Regisztráció</button>
+        <button class="nav-btn" data-page="1"><span>✅</span>Beléptetés</button>
+        <button class="nav-btn" data-page="2"><span>💳</span>Feltöltés</button>
+        <button class="nav-btn" data-page="3"><span>👥</span>Tagok</button>
+        <button class="nav-btn" data-page="4"><span>💾</span>Mentés</button>
+        <button class="nav-btn" data-page="5"><span>🔍</span>Talált kártya</button>
+        <button class="nav-btn" data-page="6"><span>📅</span>Órák</button>
+    </nav>
+
+
+    <!-- Oldalra csúsztatható fő konténer -->
+    <div class="viewport" id="viewport">
+        <div class="slider" id="slider">
+
+            <!-- 1. OLDAL: REGISZTRÁCIÓ -->
+            <div class="page">
+                <h2>Új tag regisztrációja</h2>
+                <div class="card">
+                    <div class="form-group">
+                        <label>Teljes név *</label>
+                        <input type="text" id="reg-name" placeholder="Pl.: Kovács Gábor" required>
+                    </div>
+                    <div class="form-group">
+                        <label>E-mail cím</label>
+                        <input type="email" id="reg-email" placeholder="gabor@gmail.com">
+                    </div>
+                    <div class="form-group">
+                        <label>Telefonszám</label>
+                        <input type="tel" id="reg-phone" placeholder="+36 30 123 4567">
+                    </div>
+                    <div class="form-group">
+                        <label>Bérlet típus *</label>
+                        <select id="reg-pass">
+                            <option value="4">4 alkalmas bérlet</option>
+                            <option value="6">6 alkalmas bérlet</option>
+                        </select>
+                    </div>
+                    <!-- Görgethető ÁSZF és GDPR szövegdoboz -->
+                    <div class="legal-scrollbox">
+                        <p><b>ÁSZF & GDPR ADATVÉDELMI NYILATKOZAT</b></p>
+                        <p>1. A regisztráció során megadott személyes adatokat (név, e-mail cím, telefonszám) kizárólag
+                            a tánciskola belső beléptető és bérletnyilvántartó rendszere kezeli lokálisan, a felhasználó
+                            eszközén.</p>
+                        <p>2. Az adatokat harmadik fél számára nem továbbítjuk, online felhőbe vagy külső szerverre nem
+                            mentjük (kivéve a felhasználó által manuálisan végzett biztonsági mentést).</p>
+                        <p>3. A bérletvásárlással a diák elfogadja, hogy a kártya beolvasásakor a belépési időpontok
+                            (naplózás) rögzítésre kerülnek a részvétel igazolása és az alkalmak levonása céljából.</p>
+                        <p>4. A regisztrált tag bármikor kérheti adatainak módosítását vagy végleges törlését a
+                            rendszerből a Tagok menüpont alatt.</p>
+                    </div>
+
+                    <label class="checkbox-group">
+                        <input type="checkbox" id="reg-gdpr" required>
+                        <span>Az ÁSZF-et és a GDPR nyilatkozatot elfogadom. *</span>
+                    </label>
+                    <div id="reg-status" class="status-box"></div>
+                    <button class="btn" id="btn-reg-scan">📌 NFC Kártya és Mentés</button>
+                </div>
+            </div>
+
+            <!-- 2. OLDAL: BELÉPTETÉS -->
+            <div class="page">
+                <h2>Beléptetés / Bejelentkezés</h2>
+
+                <!-- 📌 FIXÁLT INDÍTÓGOMB: Mindig a legtetején van, soha nem csúszik el! -->
+                <div id="checkin-status" class="status-box info" style="margin-bottom: 12px;">Rendszer készenlétben.
+                    Érintsd meg a kártyát...</div>
+
+                <!-- Ide ugrik be dinamikusan a legutolsó sikeres belépő vagy hiba kártyája (A gomb ALÁ) -->
+                <div id="checkin-result-container"></div>
+
+                <!-- 📋 Jelenlegi órára belépett tagok listája és lezárás gomb -->
+                <div class="card" style="margin-top: 16px;">
+                    <h3>Aktuális óra jelenléti íve</h3>
+                    <div class="history-scrollbox" id="current-class-list"
+                        style="max-height: 250px; margin-bottom: 12px; display: flex; flex-direction: column; gap: 4px;">
+                        <p style="color: var(--text-muted); text-align: center; padding: 10px; font-size: 13px;">Még
+                            nincs beléptetett diák ezen az órán.</p>
+                    </div>
+                    <button class="btn" id="btn-close-session" style="background-color: var(--success); width: 100%;">🔒
+                        Óra lezárása és mentése</button>
+                </div>
+            </div>
+
+
+
+            <!-- 3. OLDAL: BÉRLET FELTÖLTÉS -->
+            <div class="page">
+                <h2>Bérlet megújítása / Feltöltés</h2>
+                <div class="card">
+                    <p style="font-size: 13px; color: var(--text-muted);">Figyelem: Csak teljesen lejárt (0 alkalmas)
+                        bérletet lehet feltölteni!</p>
+                    <div class="form-group">
+                        <label>Új alkalmak száma</label>
+                        <select id="topup-pass">
+                            <option value="4">4 alkalom</option>
+                            <option value="6">6 alkalom</option>
+                        </select>
+                    </div>
+                    <div id="topup-status" class="status-box"></div>
+                    <button class="btn" id="btn-topup-scan">💳 Kártya érintése a feltöltéshez</button>
+                </div>
+            </div>
+
+            <!-- 4. OLDAL: TAGOK LISTÁJA -->
+            <div class="page">
+                <h2>Regisztrált tagok kezelése</h2>
+                <div class="card" style="padding: 12px; gap: 8px;">
+                    <input type="text" id="member-search" placeholder="🔍 Keresés név alapján...">
+                    <button class="btn btn-secondary" id="btn-search-nfc" style="padding: 10px; font-size: 13px;">🎴
+                        Keresés NFC leolvasással</button>
+                </div>
+                <div id="member-list-status" class="status-box"></div>
+
+                <!-- A tagok kártyái ide generálódnak le dinamikusan -->
+                <div id="members-container" style="display: flex; flex-direction: column; gap: 12px;"></div>
+            </div>
+
+            <!-- 5. OLDAL: MENTÉS / BETÖLTÉS -->
+            <div class="page">
+                <h2>Adatbázis biztonsági mentése</h2>
+                <div class="card">
+                    <h3>Mentés készítése (Export)</h3>
+                    <p style="font-size: 13px; color: var(--text-muted);">Letölti a teljes adatbázist a telefon
+                        letöltési mappájába.</p>
+                    <button class="btn" id="btn-export">📥 JSON Letöltése</button>
+                </div>
+                <div class="card">
+                    <h3>Visszaállítás (Import)</h3>
+                    <p style="font-size: 13px; color: var(--danger);">A kiválasztott fájl teljesen felülírja a helyi
+                        adatbázist!</p>
+                    <input type="file" id="file-import" accept=".json" style="display: none;">
+                    <button class="btn btn-secondary" id="btn-import-trigger">📤 Biztonsági mentés betöltése</button>
+                    <div id="backup-status" class="status-box"></div>
+                </div>
+            </div>
+
+            <!-- 6. OLDAL: TALÁLT KÁRTYA -->
+            <div class="page">
+                <h2>Kártya / Diák ellenőrzése</h2>
+
+                <!-- 📌 KÁRTYÁS KERESÉS: Most már ez van a legtetején, hogy azonnal kézre álljon! -->
+                <div id="info-status" class="status-box info" style="margin-bottom: 12px;">Rendszer készenlétben.
+                    Érintsd meg a kártyát...</div>
+
+                <!-- 🔍 NÉV ALAPÚ KERESÉS: Áttéve a kártyás gomb ALÁ -->
+                <div class="card" style="padding: 12px; gap: 8px; margin-bottom: 12px;">
+                    <p style="font-size: 13px; font-weight: 600; color: var(--primary);">Keresés név alapján:</p>
+                    <input type="text" id="info-name-search" placeholder="Írd be a diák nevét..."
+                        style="width: 100%; padding: 10px; font-size: 14px; border-radius: 8px; border: 1px solid #cbd5e1;">
+                    <div id="info-search-suggestions"
+                        style="max-height: 150px; overflow-y: auto; background: white; border-radius: 8px; margin-top: 4px; display: flex; flex-direction: column; gap: 2px;">
+                    </div>
+                </div>
+
+                <!-- A megtalált diák adatkártyája ide ugrik be -->
+                <div id="info-result-container"></div>
+            </div>
+
+
+            <!-- 7. OLDAL: MENTETT ÓRÁK VISSZANÉZÉSE -->
+            <div class="page">
+                <h2>Mentett órák jelenléti ívei</h2>
+                <div class="card" style="padding: 12px; gap: 8px;">
+                    <p style="font-size: 13px; font-weight: 600; color: var(--primary);">Keresés dátum alapján:</p>
+                    <input type="date" id="session-date-filter"
+                        style="width: 100%; padding: 10px; font-size: 14px; border-radius: 8px; border: 1px solid #cbd5e1;">
+                    <button class="btn btn-secondary" id="btn-clear-session-filter"
+                        style="padding: 10px; font-size: 13px;">❌ Szűrő törlése</button>
+                </div>
+                <div id="session-list-status" class="status-box"></div>
+
+                <!-- A mentett órák kártyái ide generálódnak le dinamikusan -->
+                <div id="sessions-container" style="display: flex; flex-direction: column; gap: 12px;"></div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Rejtett vészkonzol a telefonos hibakereséshez -->
+    <div id="debug-console"></div>
+
+    <!-- Beolvassuk az üzleti logikát -->
+    <script src="db-core.js"></script>
+    <script src="page-registration.js"></script>
+    <script src="page-checkin.js"></script>
+    <script src="page-topup.js"></script>
+    <script src="page-members.js"></script>
+    <script src="page-info.js"></script>
+    <script src="page-sessions.js"></script>
+    <script src="app-slider.js"></script> <!-- 👈 ÚJ: Ez lett a legutolsó! -->
+</body>
+
+</html>
